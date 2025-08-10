@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Profile - bio</title>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"
+/>
+<link href="https://fonts.googleapis.com/css?family=Share+Tech+Mono" rel="stylesheet">
+  <!-- HTML -->
+  
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  .container {
+    background: linear-gradient(190deg,#39393980,#25252580);
+    padding: 2rem 1rem;
+    border-radius: 10px;
+  }
+  .wrapper {
+    perspective: 1000px;
+  }
+  body {
+    font-family: 'font tech mono', monospace;
+  }
+  .profile img {
+    border-radius: 50px;
+    border: 2px solid #868686;
+  }
+  .description p {
+    font-size: 20px;
+    color: #868686;
+  }
+  .description .paragraf1 {
+    font-size: 13px;
+  }
+  .buttons-dll {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    font-size: 14px;
+    padding: 12px 30px;
+    width: 400px;
+    background: #202020;
+    font-family: 'Font tech mono', monospace;
+    border-radius: 20px;
+    color: #868686;
+    opacity: 1;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+.buttons-dll:hover {
+  background: rgba(40, 40, 40, 0.8);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  box-shadow: 0px 0px 8px #202020;
+  transform: translateY(-2px);
+}
+  .buttons-dll i {
+    font-size: 23px;
+  }
+  .buttons {
+    margin-bottom: 10px;
+  }
+  .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    height: 90vh;
+  }
+  .background-video .videobg{
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: -1;
+    height: 100vh;
+    object-fit: cover;
+    background-size: cover;
+    background-repeat: repeat;
+    
+  }
+</style>
+<body>
+  <div class="content">
+  <div class="wrapper">
+    <div class="container">
+      <div class="profile">
+        <img src="profile.jpg" alt="profile.jpg" style="height: 100px; width: 100px"/>
+      </div>
+      <div class="description">
+        <p>Muhammad Andrian</p>
+        <p class="paragraf1">Frontend developer | programmer enthusiast </p>
+      </div>
+    <div class="buttons">
+      <button class="buttons-dll" onclick="pindahtik()">
+        <i class="fab fa-tiktok"></i>
+        <p>Follow tiktok saya</p>
+      </button>
+    </div>
+    <div class="buttons">
+      <button class="buttons-dll" onclick="pindahins()">
+        <i class="fab fa-instagram"></i>
+        <p>Follow Instagram saya</p>
+      </button>
+    </div>
+    <div class="buttons">
+      <button class="buttons-dll" onclick="pindahwhats()">
+        <i class="fab fa-whatsapp"></i>
+        <p>Hubungi saya</p>
+      </button>
+    </div>
+    <div class="buttons">
+      <button class="buttons-dll" onclick="pindahyou()">
+        <i class="fab fa-youtube"></i>
+        <p>Subscribe channel saya</p>
+      </button>
+    </div>
+    <div class="buttons">
+      <button class="buttons-dll" onclick="pindahgit()">
+        <i class="fab fa-github"></i>
+        <p>Lihat projek saya</p>
+      </button>
+    </div>
+    </div>
+  </div>
+    <div class="background-video">
+      <video autoplay muted loop class="videobg">
+        <source src="video.mp4" type="video/mp4"/>
+      </video>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
